@@ -1,4 +1,4 @@
-![Class Guidelines](https://imgur.com/SWO2GUx)
+![Class Guidelines](https://i.imgur.com/SWO2GUx.png)
 # Class Design Guidelines
 
 ## Identifying the Public Interfaces
